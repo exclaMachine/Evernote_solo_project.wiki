@@ -1,3 +1,5 @@
 Welcome to the Noti-Ty wiki
 
-This is a clone of EverNote called Noti-Ty
+Noti-Ty is a minimalist note taking app for storing your great ideas!
+
+https://noti-ty.herokuapp.com/
